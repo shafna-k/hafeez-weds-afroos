@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mohammed Hafeez & Afroos Shahana | Wedding Invitation</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wedding Invitation · Mohammed Hafeez &amp; Afroos Shahana">
+<meta property="og:description" content="Saturday, 9 January 2027 
+Groom's Residence
+Tap to open your invitation.">
+<meta property="og:image" content="https://hafeez-weds-afroos.vercel.app/preview.jpg">
+<meta property="og:url" content="https://hafeez-weds-afroos.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  @font-face { font-family: 'Cormorant'; src: url('fonts/cormorant.woff2') format('woff2'); font-style: normal; font-display: swap; }
+  @font-face { font-family: 'Cormorant'; src: url('fonts/cormorant-italic.woff2') format('woff2'); font-style: italic; font-display: swap; }
+  @font-face { font-family: 'GreatVibes'; src: url('fonts/great-vibes.woff2') format('woff2'); font-display: swap; }
+  @font-face { font-family: 'Allura'; src: url('fonts/allura.woff2') format('woff2'); font-display: swap; }
+  @font-face { font-family: 'Pinyon'; src: url('fonts/pinyon.woff2') format('woff2'); font-display: swap; }
+  @font-face { font-family: 'LibSerif'; src: url('fonts/libserif.woff2') format('woff2'); font-style: normal; font-display: swap; }
+  @font-face { font-family: 'LibSerif'; src: url('fonts/libserif-italic.woff2') format('woff2'); font-style: italic; font-display: swap; }
+  @font-face { font-family: 'Amiri'; src: url('fonts/amiri.woff2') format('woff2'); font-display: swap; }
+
+  :root {
+    --ink: #4a1c30; --soft: #7b5160; --gold: #c4a466; --maroon: #962838; --deep: #7a1f33;
+    --cream: #efe6d8; --card: rgba(255, 250, 244, .86);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background: #2a0f18; }
+  body { display: flex; flex-direction: column; align-items: center; background: #2a0f18; }
+
+ .page { width: min(100vw, 480px); aspect-ratio: 1080 / 1919; background: #f3ece0; }
+ .page img { display: block; width: 100%; height: 100%; }
+
+  /* one background that stays still while the details scroll over it */
+  .rest { position: relative; width: min(100vw, 480px); container-type: inline-size; }
+  .rest-bg { position: sticky; top: 0; z-index: 0; width: 100%; height: 100vh; height: 100svh; margin-bottom: -100vh; margin-bottom: -100svh; background: #e4d6c8 url('images/bg.jpg') center / cover no-repeat; }
+  .rest-content { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 5cqw; padding: 34vh 7cqw 24vh; padding-top: 34svh; padding-bottom: 24svh; color: var(--ink); }
+  /* ---------- cards ---------- */
+  .rest-content { position: relative; z-index: 2; display: flex; flex-direction: column; gap: 5cqw; padding: 4cqw 7cqw 38cqw; }
+  .card {
+    position: relative; padding: 5cqw 6cqw 6cqw; text-align: center; color: var(--ink);
+    background: rgba(255, 249, 245, .8); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); border: .3cqw solid rgba(255, 255, 255, .85); border-radius: 5cqw;
+    box-shadow: 0 1.5cqw 5cqw rgba(74, 28, 48, .15);
+  }
+  .orn { display: flex; align-items: center; justify-content: center; gap: 2.4cqw; margin-bottom: 3cqw; }
+  .orn::before, .orn::after { content: ''; height: .25cqw; width: 20cqw; background: linear-gradient(90deg, transparent, var(--gold)); }
+  .orn::after { transform: scaleX(-1); }
+  .orn i { width: 2.2cqw; height: 2.2cqw; background: var(--maroon); transform: rotate(45deg); }
+  .label { font-family: 'Cormorant', serif; font-size: 2.9cqw; letter-spacing: .38em; padding-left: .38em; text-transform: uppercase; color: var(--soft); }
+  .serif-i { font-family: 'Cormorant', serif; font-style: italic; }
+
+  .when { font-size: 7.6cqw; line-height: 1.2; margin-top: 3.5cqw; font-variant-numeric: lining-nums; }
+  .time { font-family: 'Pinyon', cursive; font-size: 13cqw; line-height: 1.35; margin-top: 1cqw; }
+  .at { font-size: 6.2cqw; line-height: 1.2; margin-top: 2cqw; }
+
+  .count-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.6cqw; margin-top: 4.5cqw; }
+  .cbox { padding: 3cqw 0 2.2cqw; border-radius: 3cqw; background: rgba(240, 220, 214, .75); border: .25cqw solid rgba(255, 255, 255, .8); }
+  .cbox b { display: block; font-family: 'Cormorant', serif; font-weight: 400; font-size: 8.6cqw; line-height: 1.1; font-variant-numeric: lining-nums; }
+  .cbox span { display: block; margin-top: 1cqw; font-family: 'Cormorant', serif; font-size: 2.1cqw; letter-spacing: .2em; padding-left: .2em; text-transform: uppercase; color: var(--soft); }
+
+  .qmark { font-family: 'Cormorant', serif; font-size: 14cqw; line-height: .6; height: 7cqw; text-align: left; color: rgba(150, 40, 56, .35); margin-top: 2cqw; }
+  .quote { font-size: 5.3cqw; line-height: 1.55; margin-top: 1cqw; }
+
+  .arabic { font-family: 'Amiri', serif; direction: rtl; font-size: 6.4cqw; line-height: 2; margin-top: 1cqw; }
+  .verse-en { font-size: 4.7cqw; line-height: 1.6; margin-top: 4cqw; }
+  .verse-ref { margin-top: 4cqw; font-family: 'Cormorant', serif; font-size: 2.8cqw; letter-spacing: .3em; padding-left: .3em; text-transform: uppercase; color: var(--soft); }
+
+  .venue { font-size: 9cqw; line-height: 1.15; margin-top: 3.5cqw; }
+  .address { margin-top: 2.4cqw; font-family: 'Cormorant', serif; font-weight: 600; font-size: 3cqw; letter-spacing: .22em; padding-left: .22em; text-transform: uppercase; }
+  .address[hidden] { display: none; }
+  .map-frame { position: relative; margin-top: 5cqw; aspect-ratio: 16 / 11; border-radius: 3.5cqw; overflow: hidden; background: rgba(240, 220, 214, .75); border: .3cqw solid rgba(255, 255, 255, .85); display: flex; align-items: center; justify-content: center; }
+  .map-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .pin-note { font-family: 'Cormorant', serif; font-style: italic; font-size: 4.4cqw; padding: 4cqw; color: var(--soft); }
+  .dir-bar { margin-top: 3cqw; padding: 2.6cqw 3cqw 2.6cqw 4cqw; display: flex; align-items: center; justify-content: space-between; gap: 3cqw; text-align: left; border-radius: 3.5cqw; background: rgba(240, 220, 214, .6); border: .25cqw solid rgba(255, 255, 255, .8); }
+  .dir-bar .t b { display: block; font-family: 'Cormorant', serif; font-style: italic; font-weight: 400; font-size: 4.4cqw; }
+  .dir-bar .t span { display: block; margin-top: .6cqw; font-family: 'Cormorant', serif; font-size: 2.3cqw; letter-spacing: .12em; text-transform: uppercase; color: var(--soft); }
+  .dir-bar .t span[hidden] { display: none; }
+  .dir-btn { flex: none; text-decoration: none; white-space: nowrap; padding: 2.6cqw 4.2cqw; border-radius: 2.4cqw; background: var(--deep); color: #fff7ec; font-family: 'Cormorant', serif; font-weight: 600; font-size: 3cqw; letter-spacing: .1em; }
+  .dir-btn[hidden] { display: none; }
+
+  /* ---------- music button ---------- */
+  .music { position: fixed; bottom: 18px; left: 50%; margin-left: calc(min(100vw, 480px) / 2 - 62px); width: 44px; height: 44px; border-radius: 50%; z-index: 20; border: 1.5px solid rgba(255, 247, 236, .6); background: var(--deep); color: #fff7ec; font-size: 20px; cursor: pointer; box-shadow: 0 4px 14px rgba(74, 28, 48, .35); }
+  .music[hidden] { display: none; }
+  .music.on { animation: pulse 2.2s ease-in-out infinite; }
+  @keyframes pulse { 50% { box-shadow: 0 0 0 8px rgba(150, 40, 56, .18), 0 4px 14px rgba(74, 28, 48, .35); } }
+
+  /* ---------- falling petals ---------- */
+  .petals { position: fixed; top: 0; bottom: 0; left: 50%; width: min(100vw, 480px); transform: translateX(-50%); pointer-events: none; overflow: hidden; z-index: 5; }
+  .petals i { position: absolute; top: -6vh; border-radius: 50%; background: rgba(150, 40, 60, .5); animation: fall linear infinite; }
+  @keyframes fall { 0% { transform: translate3d(0, -6vh, 0) rotate(0deg); opacity: 0; } 10% { opacity: 1; } 100% { transform: translate3d(var(--drift), 112vh, 0) rotate(var(--spin)); opacity: .9; } }
+  @media (prefers-reduced-motion: reduce) { .petals { display: none; } }
+</style>
+</head>
+<body>
+
+<div class="petals" id="petals" aria-hidden="true"></div>
+<button class="music" id="music" type="button" aria-label="Play or pause music" hidden>&#9835;</button>
+<audio id="audio" src="audio/music.mp3" loop preload="none"></audio>
+
+<!-- FIRST PAGE : your designed card -->
+<section class="page"><img src="images/page1.png" width="1080" height="1919" alt="Wedding invitation: Mohammed Hafeez and Afroos Shahana"></section>
+<!-- EVERYTHING BELOW : one fixed background, the details scroll over it -->
+<main class="rest">
+  <div class="rest-bg" aria-hidden="true"></div>
+  <div class="rest-content">
+
+    <div class="card">
+      <div class="orn"><i></i></div>
+      <div class="label">Wedding Ceremony</div>
+      <div class="serif-i when">January 09, Saturday</div>
+      <div class="time">4:00 PM</div>
+      <div class="serif-i at">Groom&rsquo;s Residence</div>
+    </div>
+
+    <div class="card">
+      <div class="orn"><i></i></div>
+      <div class="label">Counting Down</div>
+      <div class="count-row">
+        <div class="cbox"><b id="cd-days">00</b><span>Days</span></div>
+        <div class="cbox"><b id="cd-hours">00</b><span>Hrs</span></div>
+        <div class="cbox"><b id="cd-mins">00</b><span>Min</span></div>
+        <div class="cbox"><b id="cd-secs">00</b><span>Sec</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="orn"><i></i></div>
+      <div class="label">Love</div>
+      <div class="qmark">&ldquo;</div>
+      <p class="serif-i quote">With hearts full of joy and gratitude, we invite you to join us as we begin this beautiful journey of marriage together. Your presence will make our celebration even more special.</p>
+    </div>
+
+    <div class="card">
+      <div class="arabic" lang="ar">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً</div>
+      <p class="serif-i verse-en">&ldquo;And among His signs is that He created for you spouses from among yourselves, that you may find tranquility in them; and He placed between you affection and mercy.&rdquo;</p>
+      <div class="verse-ref">&mdash; Surah Ar-Rum (30:21)</div>
+    </div>
+
+    <div class="card">
+      <div class="orn"><i></i></div>
+      <div class="label">Join Us At</div>
+      <div class="serif-i venue" id="venue-name"></div>
+      <div class="address" id="venue-address" hidden></div>
+      <div class="map-frame" id="map-frame"></div>
+      <div class="dir-bar">
+        <div class="t"><b id="bar-name"></b><span id="bar-address"></span></div>
+        <a class="dir-btn" id="dir-btn" target="_blank" rel="noopener" hidden>Directions &rarr;</a>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<script>
+/* ============================================================
+   EDIT THESE DETAILS
+   ============================================================ */
+const WEDDING = {
+  // Countdown target (year-month-day T time, +05:30 = India time)
+  date: '2027-01-09T16:00:00+05:30',
+
+  // Auto-scroll after opening: on/off, how many seconds it runs, and speed (pixels per second)
+  autoScroll: true,
+  autoScrollSeconds: 15,
+  autoScrollSpeed: 110,
+
+  // Falling petals on/off
+  petals: true,
+
+  // Location card
+  venueName: 'Groom’s Residence',
+  address: 'Ummathur,Parakkadavu',     // e.g. 'House name, Street, Town, Kerala'  (shows the map on the page)
+  mapsLink:'https://www.google.com/maps/dir/?api=1&destination=11.7319400,75.6252070'
+  
+  // paste the "Share" link from Google Maps (opens when guests tap Directions)
+};
+/* ============================================================ */
+
+// ----- Countdown -----
+(function () {
+  const target = new Date(WEDDING.date).getTime();
+  const el = id => document.getElementById(id);
+  const pad = n => String(n).padStart(2, '0');
+  function tick() {
+    let diff = Math.max(0, target - Date.now());
+    const d = Math.floor(diff / 86400000); diff -= d * 86400000;
+    const h = Math.floor(diff / 3600000);  diff -= h * 3600000;
+    const m = Math.floor(diff / 60000);    diff -= m * 60000;
+    const s = Math.floor(diff / 1000);
+    el('cd-days').textContent = pad(d);
+    el('cd-hours').textContent = pad(h);
+    el('cd-mins').textContent = pad(m);
+    el('cd-secs').textContent = pad(s);
+  }
+  tick(); setInterval(tick, 1000);
+})();
+
+// ----- Location card -----
+(function () {
+  const $ = id => document.getElementById(id);
+  $('venue-name').textContent = WEDDING.venueName;
+  $('venue-address').textContent = WEDDING.address;
+  $('bar-name').textContent = WEDDING.venueName;
+  $('bar-address').textContent = WEDDING.address;
+  if (!WEDDING.address) { $('venue-address').hidden = true; $('bar-address').hidden = true; }
+
+  const frame = $('map-frame');
+  if (WEDDING.address) {
+    const iframe = document.createElement('iframe');
+    iframe.loading = 'lazy';
+    iframe.title = 'Map';
+    iframe.src = 'https://maps.google.com/maps?q=' + encodeURIComponent(WEDDING.address) + '&z=15&output=embed';
+    frame.appendChild(iframe);
+  } else {
+    frame.innerHTML = '<div class="pin-note">' +
+      (WEDDING.mapsLink ? 'Tap Directions to open the location' : 'Add the address in index.html to show the map here') + '</div>';
+  }
+  const link = WEDDING.mapsLink ||
+    (WEDDING.address ? 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(WEDDING.address) : '');
+  if (link) { const b = $('dir-btn'); b.href = link; b.hidden = false; }
+})();
+
+// ----- Music button: appears only when audio/music.mp3 is present -----
+(function () {
+  const audio = document.getElementById('audio');
+  const btn = document.getElementById('music');
+  audio.addEventListener('loadedmetadata', () => { btn.hidden = false; }, { once: true });
+  audio.addEventListener('error', () => { btn.hidden = true; });
+  audio.load();
+  btn.addEventListener('click', () => {
+    if (audio.paused) { audio.play().then(() => btn.classList.add('on')).catch(() => {}); }
+    else { audio.pause(); btn.classList.remove('on'); }
+  });
+})();
+
+
+// ----- Falling petals -----
+(function () {
+  if (!WEDDING.petals) return;
+  const box = document.getElementById('petals');
+  for (let i = 0; i < 14; i++) {
+    const p = document.createElement('i');
+    const w = 7 + Math.random() * 9;
+    p.style.left = Math.random() * 100 + '%';
+    p.style.width = w + 'px';
+    p.style.height = w * 1.55 + 'px';
+    p.style.animationDuration = 9 + Math.random() * 9 + 's';
+    p.style.animationDelay = -Math.random() * 16 + 's';
+    p.style.setProperty('--drift', (Math.random() * 90 - 45) + 'px');
+    p.style.setProperty('--spin', (180 + Math.random() * 360) + 'deg');
+    box.appendChild(p);
+  }
+})();
+
+// ----- Auto-scroll: moves the page down slowly for a few seconds, then stops (stops at once if the visitor touches the page) -----
+(function () {
+  if (!WEDDING.autoScroll) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let stop = false;
+  const total = WEDDING.autoScrollSeconds * 1000;
+  setTimeout(() => {
+    if (stop) return;
+    const start = performance.now();
+    const px = WEDDING.autoScrollSpeed;   // pixels per second
+    let pos = window.pageYOffset || 0, last = start;
+    function step(t) {
+      if (stop || t - start >= total) return;
+      pos += px * (t - last) / 1000; last = t;
+      window.scrollTo(0, pos);
+      requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }, 1500);
+})();
+</script>
+</body>
+</html>
